@@ -15,6 +15,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MKLauncherTV"
+rootProject.name = "MKLauncher TV"
 include ':app'
 include ':lib_reutilskit'
