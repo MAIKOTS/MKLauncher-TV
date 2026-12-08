@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Quando focado -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/foco_fundo" />
+            <corners android:radius="16dp" />
+            <stroke android:width="2dp" android:color="@color/borda" />
+        </shape>
+    </item>
+    <!-- Estado normal (Opaco para esconder os apps que passam atrás) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/fundo_launcher" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</selector>
