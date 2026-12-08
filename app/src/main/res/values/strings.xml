@@ -1,0 +1,21 @@
+<resources>
+    <string name="nome_app">MKLauncher TV</string>
+    
+    <!-- Textos da Tela Principal -->
+    <string name="meus_aplicativos">Lancador de apps TV by: Maiko Tavares</string>
+    <string name="otimizando_sistema">Otimizando sistema e carregando apps...</string>
+    <string name="nenhum_app">Nenhum aplicativo encontrado.</string>
+    <string name="erro_carregar">Erro: %1$s</string>
+    
+    <!-- Títulos das Fileiras -->
+    <string name="apps_tv">Apps de TV</string>
+    <string name="apps_celular">Apps de Celular</string>
+    <string name="apps_sistema">Sistema</string>
+    
+    <!-- Menu Hamburger -->
+    <string name="menu_opcoes">Opções</string>
+    <string name="menu_limpar_memoria">Limpar memória (Fechar 2º plano)</string>
+    <string name="menu_reiniciar">Reiniciar Launcher</string>
+    <string name="menu_configuracoes">Configurações do Sistema</string>
+    <string name="memoria_limpa">Memória limpa! Apps em segundo plano fechados.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Dark OLED -->
+    <color name="preto">#000000</color>
+    <color name="fundo_launcher">#1E1E1E</color> <!-- Cor de fundo do launcher -->
+    <color name="superficie">#0A0A0D</color>
+    <color name="superficie_alta">#141418</color>
+    <color name="borda">#232329</color>
+    <color name="destaque">#6366F1</color>
+    <color name="texto">#ECECF1</color>
+    <color name="texto_mudo">#8B8B96</color>
+    <color name="texto_dica">#5C5C66</color>
+    <color name="texto_usuario">#FFFFFF</color>
+    <color name="escurecer">#B3000000</color>
+    <color name="toque">#33FFFFFF</color>
+    
+    <!-- Cores de Foco (TV) -->
+    <color name="foco_fundo">#3A3D41</color>
+</resources>
