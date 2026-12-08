@@ -1,0 +1,20 @@
+reutilskit
+drawable bg_badge_privado
+drawable bg_botao_outline
+drawable bg_botao_primario
+drawable bg_card_repositorio
+drawable bg_dialogo_botao
+drawable bg_dialogo_card
+drawable bg_dialogo_input
+drawable bg_dialogo_item
+drawable ic_arquivo
+drawable ic_arquivo_code
+drawable ic_atualizar
+drawable ic_cadeado
+drawable ic_estrela
+drawable ic_pasta
+drawable ic_pasta_code
+drawable ic_sem_internet
+drawable ic_seta_baixo
+drawable ic_voltar
+layout tela_vazia
