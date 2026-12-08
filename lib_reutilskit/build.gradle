@@ -18,7 +18,6 @@ android {
 }
 
 dependencies {
-    // Adicione esta linha para o ModoImersivo funcionar perfeitamente
     implementation 'androidx.core:core:1.13.1'
     implementation 'androidx.documentfile:documentfile:1.1.0'
 }
