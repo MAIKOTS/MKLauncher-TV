@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+.idea/
+
+# Gradle build outputs
+**/build/
+
+# Android local configuration
+local.properties
+
+# Android Studio captures
+captures/
+
+# Keystores and signing files
+*.jks
+*.keystore
+
+# Native crash dumps
+*.hprof
+
+# Logs
+*.log
+
+# macOS and Windows
+.DS_Store
+Thumbs.db
