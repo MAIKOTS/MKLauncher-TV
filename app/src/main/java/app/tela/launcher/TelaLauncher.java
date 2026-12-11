@@ -148,7 +148,6 @@ public class TelaLauncher extends LinearLayout implements AdaptadorApps.Navegaca
         
         RecyclerView recycler = secaoView.findViewById(R.id.recycler_apps);
         recycler.setLayoutManager(new LinearLayoutManager(contexto, LinearLayoutManager.HORIZONTAL, false));
-        recycler.setHasFixedSize(true);
         
         int indiceFileira = listaFileiras.size();
         
